@@ -2,3 +2,6 @@ streamlit>=1.40
 deep-translator>=1.11
 edge-tts>=6.1
 SpeechRecognition>=3.10
+imageio-ffmpeg>=0.5
+python-docx>=1.1
+pypdf>=4.0
