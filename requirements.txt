@@ -1,2 +1,4 @@
-streamlit>=1.30
+streamlit>=1.40
 deep-translator>=1.11
+edge-tts>=6.1
+SpeechRecognition>=3.10
